@@ -4,11 +4,11 @@
 
 🇫🇷 **[Français](#français)** | 🇬🇧 **[English](#english)**
 
-🟢 Projet actif · 🟡 0.7 Alpha r1 en développement
+🟢 Projet actif · 🟡 Community Preview en préparation
 
 ---
 
-# 🇫🇷 Français
+# Français
 
 ## 🏰 Présentation du projet
 
@@ -21,6 +21,32 @@ Notre ambition est de proposer une traduction française complète, fidèle aux 
 >
 > La version américaine sert de référence comparative et de base technique.
 > Notre priorité reste le respect du sens et de l'esprit de l'œuvre originale.
+
+---
+
+## 👤 À propos de l'auteur — Renka
+
+Passionné de jeux vidéo rétro et de traduction, King's Field III n'est pas mon premier projet de localisation française.
+
+J'ai précédemment réalisé et publié une traduction française intégrale d'**Arcus Odyssey sur Mega Drive**, référencée sur la T.R.A.F.
+
+| Projet | Plateforme | Version | État |
+| :--- | :--- | :---: | :--- |
+| **Arcus Odyssey** | Mega Drive | 1.2 | ✅ Terminé à 100 % |
+| **King's Field III** | PlayStation | 0.7 Alpha r1 | 🟡 En développement |
+
+Cette expérience m'a permis d'acquérir une connaissance concrète des difficultés liées à la traduction, aux contraintes techniques et à la finalisation d'un projet de localisation.
+
+Avec King's Field III, je souhaite aller encore plus loin, en proposant une traduction ambitieuse, soignée et respectueuse de l'œuvre originale.
+
+> [!TIP]
+> **Une petite aventure en attendant King's Field III ?**
+>
+> N'hésitez pas à découvrir ou redécouvrir Arcus Odyssey grâce à mon précédent patch français. J'espère que vous prendrez autant de plaisir à y jouer que j'en ai pris à le traduire.
+>
+> 🎮 [Découvrir mon patch français d'Arcus Odyssey sur la T.R.A.F.](https://traf.romhack.org/?p=patchs&pid=1876)
+
+Merci à toutes celles et ceux qui suivent mes projets et partagent cette passion pour les jeux vidéo rétro.
 
 ---
 
@@ -69,6 +95,23 @@ Une attention particulière sera portée à la vitesse des déplacements, des en
 > [!NOTE]
 > Les éditions Enhanced seront développées séparément.
 > La stabilité de l'édition Standard reste prioritaire.
+
+---
+
+## 🎬 Vidéos et restauration japonaise
+
+Nous étudions également la possibilité de proposer deux options concernant les séquences vidéo.
+
+| Option | Version requise | Objectif |
+| :--- | :--- | :--- |
+| **Standard** | Américaine | Conservation des vidéos américaines |
+| **Restoration** | Américaine et japonaise | Restauration locale des vidéos japonaises et sous-titrage français |
+
+L'option Restoration vise à proposer une expérience plus proche de l'œuvre japonaise originale.
+
+Elle nécessiterait que le joueur dispose de ses propres exemplaires des deux versions du jeu, sans distribution directe des ressources originales japonaises par notre projet.
+
+Ces possibilités restent soumises aux vérifications techniques et aux autorisations nécessaires.
 
 ---
 
@@ -131,13 +174,15 @@ Notre priorité n'est pas de traduire le jeu le plus rapidement possible, mais d
 
 | Version | Objectif | État |
 | :--- | :--- | :--- |
+| **0.5 Alpha Community Preview** | Première découverte communautaire | 🟡 En préparation |
 | **0.6 Alpha r3** | Jalon technique de référence | 🟢 Atteint |
-| **0.7 Alpha r1** | Première version cumulative | 🟡 En développement |
+| **0.7 Alpha r1** | Version cumulative de développement | 🟡 En cours de validation |
 | **0.8 Bêta** | Finalisation de la traduction | ⚪ Planifiée |
 | **0.9 RC** | Vérifications globales et corrections | ⚪ Planifiée |
 | **1.0 Standard** | Publication de l'édition finale | ⚪ Planifiée |
 | **Enhanced 30 FPS** | Édition améliorée | 🔵 À l'étude |
 | **Enhanced 60 FPS** | Édition améliorée | 🟣 À l'étude |
+| **Restoration** | Restauration des vidéos japonaises | 🔵 À l'étude |
 | **1.x** | Suivi, corrections et nouvelles améliorations | ♻️ Après publication |
 
 > [!NOTE]
@@ -147,16 +192,44 @@ Notre priorité n'est pas de traduire le jeu le plus rapidement possible, mais d
 
 ---
 
-## 📖 État actuel du projet
+## 🌟 Community Preview
+
+Une première version de découverte est actuellement en préparation.
+
+Cette édition préliminaire a pour objectif de permettre à la communauté de découvrir une partie du travail déjà accompli et de participer à son amélioration.
+
+Elle devrait notamment présenter :
+
+- Les menus et l'interface en français.
+- Les noms des objets et des sorts.
+- Une partie des dialogues traduits.
+- Un aperçu de la qualité de notre localisation.
+
+Le contenu définitif de cette édition sera précisé dans ses notes de publication.
+
+> [!WARNING]
+> **La Community Preview ne sera pas une traduction complète.**
+>
+> Certains textes, descriptions, inscriptions et dialogues resteront en anglais.
+>
+> Notre version interne de développement est plus avancée que cette première édition de découverte.
+
+Nous souhaitons proposer cette présentation dès que sa préparation et les vérifications nécessaires auront été achevées.
+
+---
+
+## 📖 État actuel du développement
 
 La traduction est déjà bien avancée.
 
 Les dialogues, les menus, les objets, les descriptions, les fiches de personnages et de créatures, les inscriptions et les messages d'événements ont fait l'objet d'un important travail de traduction et de vérification.
 
 > [!TIP]
-> **Notre prochain objectif : la version 0.7 Alpha r1.**
+> **La version interne 0.7 Alpha r1 a été construite.**
 >
-> Cette version a pour vocation de réunir les traductions actuellement préparées et approuvées dans une première version cumulative.
+> Elle réunit une grande partie des traductions actuellement préparées et approuvées.
+>
+> Sa validation en jeu reste à effectuer.
 
 Les vérifications en jeu et la finalisation des dernières séquences vidéo restent en cours ou à venir.
 
@@ -202,20 +275,22 @@ Merci à toutes celles et ceux qui choisiront de m'accompagner dans cette aventu
 
 ### À quoi servirait votre soutien ?
 
-Un système de soutien volontaire pourra être proposé afin de contribuer aux frais de développement :
-
 - Outils de traduction et d'analyse.
 - Abonnements aux outils d'intelligence artificielle.
 - Matériel et environnement de test.
 - Documentation technique.
 - Développement et maintenance des outils.
 
+### ☕ Apporter votre soutien
+
+Si vous souhaitez contribuer volontairement aux frais du projet, vous pouvez utiliser le bouton **Sponsor** de ce dépôt ou mon lien PayPal.
+
+**[❤️ Soutenir le projet via PayPal](https://paypal.me/Megamimh62)**
+
 > [!NOTE]
 > **Le soutien financier restera entièrement facultatif.**
 >
 > Notre intention est de permettre à tous les joueurs d'accéder gratuitement aux éditions dont la diffusion aura été autorisée, sans contenu exclusif réservé aux personnes apportant un soutien financier.
-
-Les modalités de soutien seront précisées ultérieurement.
 
 Même un simple encouragement, un signalement de problème ou un partage du projet constitue une aide précieuse.
 
@@ -227,6 +302,7 @@ Merci à :
 
 - **FromSoftware**, pour la création de cette série exceptionnelle et de son univers.
 - **JonathanDC64**, pour ses recherches et son travail sur les modes 30 et 60 FPS.
+- **La T.R.A.F.**, pour son travail de référencement et de préservation des traductions françaises.
 - La communauté King's Field.
 - Les passionnés de traduction et de rétro-ingénierie.
 - Toutes les personnes qui contribueront au projet.
@@ -247,7 +323,7 @@ Les droits sur le jeu original et ses ressources appartiennent à leurs proprié
 
 ---
 
-# 🇬🇧 English
+# English
 
 ## 🏰 About the project
 
@@ -260,6 +336,32 @@ Our ambition is to deliver a complete French translation faithful to the origina
 >
 > The American version serves as a comparative reference and technical foundation.
 > Our priority is to preserve the meaning and spirit of the original work.
+
+---
+
+## 👤 About the author — Renka
+
+As a passionate retro gaming and fan translation enthusiast, King's Field III is not my first French localization project.
+
+I previously completed and released a full French translation of **Arcus Odyssey for the Sega Mega Drive**, listed on the T.R.A.F. website.
+
+| Project | Platform | Version | Status |
+| :--- | :--- | :---: | :--- |
+| **Arcus Odyssey** | Sega Mega Drive | 1.2 | ✅ 100% complete |
+| **King's Field III** | PlayStation | 0.7 Alpha r1 | 🟡 In development |
+
+This experience gave me practical knowledge of the challenges involved in translation, technical limitations and bringing a localization project to completion.
+
+With King's Field III, I aim to go even further by delivering an ambitious, carefully crafted translation that respects the original work.
+
+> [!TIP]
+> **A little adventure while waiting for King's Field III?**
+>
+> Feel free to discover or rediscover Arcus Odyssey through my previous French translation patch. I hope you will enjoy playing it as much as I enjoyed translating it.
+>
+> 🎮 [Discover my Arcus Odyssey French translation on T.R.A.F.](https://traf.romhack.org/?p=patchs&pid=1876)
+
+Thank you to everyone who follows my projects and shares my passion for retro gaming.
 
 ---
 
@@ -308,6 +410,23 @@ Particular attention will be paid to movement speed, enemies, animations, combat
 > [!NOTE]
 > The Enhanced editions will be developed separately.
 > The stability of the Standard edition remains our priority.
+
+---
+
+## 🎬 Videos and Japanese restoration
+
+We are also exploring the possibility of offering two options for video sequences.
+
+| Option | Required versions | Goal |
+| :--- | :--- | :--- |
+| **Standard** | American | Preserve the American videos |
+| **Restoration** | American and Japanese | Local restoration of Japanese videos with French subtitles |
+
+The Restoration option aims to provide an experience closer to the original Japanese work.
+
+Players would need their own copies of both game versions, without original Japanese game assets being directly distributed by our project.
+
+These options remain subject to technical verification and the necessary permissions.
 
 ---
 
@@ -370,19 +489,47 @@ Our priority is not to translate the game as quickly as possible, but to deliver
 
 | Version | Goal | Status |
 | :--- | :--- | :--- |
+| **0.5 Alpha Community Preview** | First community preview | 🟡 In preparation |
 | **0.6 Alpha r3** | Technical reference milestone | 🟢 Completed |
-| **0.7 Alpha r1** | First cumulative build | 🟡 In development |
+| **0.7 Alpha r1** | Cumulative development build | 🟡 Undergoing validation |
 | **0.8 Beta** | Translation finalization | ⚪ Planned |
 | **0.9 RC** | Global testing and corrections | ⚪ Planned |
 | **1.0 Standard** | Final release | ⚪ Planned |
 | **Enhanced 30 FPS** | Enhanced edition | 🔵 Under consideration |
 | **Enhanced 60 FPS** | Enhanced edition | 🟣 Under consideration |
+| **Restoration** | Japanese video restoration | 🔵 Under consideration |
 | **1.x** | Maintenance, fixes and further improvements | ♻️ Post-release |
 
 > [!NOTE]
 > **The release of version 1.0 will not necessarily mark the end of the project.**
 >
 > Community feedback, new technical discoveries and player suggestions may lead to future updates.
+
+---
+
+## 🌟 Community Preview
+
+An initial preview edition is currently in preparation.
+
+This preliminary edition aims to give the community an opportunity to discover part of the work already completed and contribute to its improvement.
+
+It is expected to feature:
+
+- French menus and user interface.
+- French item and spell names.
+- Partially translated dialogue.
+- An early look at the quality of our localization.
+
+The final contents of this edition will be detailed in its release notes.
+
+> [!WARNING]
+> **The Community Preview will not be a complete translation.**
+>
+> Some text, descriptions, signs and dialogue will remain in English.
+>
+> Our internal development build is more advanced than this initial preview edition.
+
+We hope to make this preview available once its preparation and the necessary checks have been completed.
 
 ---
 
@@ -393,9 +540,11 @@ The translation is already well advanced.
 Extensive translation and verification work has been carried out on dialogues, menus, items, descriptions, character and creature information, signs and event messages.
 
 > [!TIP]
-> **Our next milestone: version 0.7 Alpha r1.**
+> **Our internal 0.7 Alpha r1 build has been created.**
 >
-> This version aims to bring the currently prepared and approved translations together into a first cumulative build.
+> It brings together a large portion of the currently prepared and approved translations.
+>
+> In-game validation is still required.
 
 In-game verification and the remaining video translation work are still ongoing or planned.
 
@@ -439,20 +588,22 @@ Thank you to everyone who chooses to join me on this journey.
 
 ### How would your support help?
 
-Voluntary sponsorship may be introduced to help cover development-related expenses:
-
 - Translation and analysis tools.
 - AI tool subscriptions.
 - Testing equipment and environments.
 - Technical documentation.
 - Tool development and maintenance.
 
+### ☕ Make a contribution
+
+If you wish to voluntarily contribute towards development expenses, you can use the **Sponsor** button on this repository or my PayPal link.
+
+**[❤️ Support the project via PayPal](https://paypal.me/Megamimh62)**
+
 > [!NOTE]
 > **Financial support will remain entirely optional.**
 >
 > Our intention is to make authorized releases freely available to everyone, without content restricted exclusively to financial supporters.
-
-Further information about sponsorship will be provided at a later date.
 
 Even a simple message of encouragement, a bug report or sharing the project is greatly appreciated.
 
@@ -462,6 +613,7 @@ Even a simple message of encouragement, a bug report or sharing the project is g
 
 - **FromSoftware**, for creating this remarkable series and its universe.
 - **JonathanDC64**, for his research and work on the 30 and 60 FPS modes.
+- **T.R.A.F.**, for documenting and preserving French fan translations.
 - The King's Field community.
 - Fan translators and reverse-engineering enthusiasts.
 - Everyone who contributes to this project.
@@ -485,3 +637,5 @@ All original game rights belong to their respective owners.
 ### ⚔️ Made with passion for King's Field and its community.
 
 ### ⚔️ Réalisé avec passion pour King's Field et sa communauté.
+
+**Renka**
