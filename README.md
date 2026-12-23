@@ -19,7 +19,8 @@ Notre ambition est de proposer une traduction française complète, fidèle aux 
 > [!IMPORTANT]
 > **Le japonais constitue notre source principale.**
 >
-> La version américaine sert de référence comparative et de base technique. Notre priorité reste le respect du sens et de l'esprit de l'œuvre originale.
+> La version américaine sert de référence comparative et de base technique.
+> Notre priorité reste le respect du sens et de l'esprit de l'œuvre originale.
 
 ---
 
@@ -66,7 +67,8 @@ Une édition visant une fluidité optimale, sous réserve de faisabilité techni
 Une attention particulière sera portée à la vitesse des déplacements, des ennemis, des animations, des combats et des événements du jeu.
 
 > [!NOTE]
-> Les éditions Enhanced seront développées séparément. La stabilité de l'édition Standard reste prioritaire.
+> Les éditions Enhanced seront développées séparément.
+> La stabilité de l'édition Standard reste prioritaire.
 
 ---
 
@@ -136,6 +138,12 @@ Notre priorité n'est pas de traduire le jeu le plus rapidement possible, mais d
 | **1.0 Standard** | Publication de l'édition finale | ⚪ Planifiée |
 | **Enhanced 30 FPS** | Édition améliorée | 🔵 À l'étude |
 | **Enhanced 60 FPS** | Édition améliorée | 🟣 À l'étude |
+| **1.x** | Suivi, corrections et nouvelles améliorations | ♻️ Après publication |
+
+> [!NOTE]
+> **La publication de la version 1.0 ne marquera pas nécessairement la fin du projet.**
+>
+> Les retours de la communauté, les nouvelles découvertes techniques et les suggestions des joueurs pourront donner lieu à de futures mises à jour.
 
 ---
 
@@ -250,7 +258,8 @@ Our ambition is to deliver a complete French translation faithful to the origina
 > [!IMPORTANT]
 > **The original Japanese text is our primary source.**
 >
-> The American version serves as a comparative reference and technical foundation. Our priority is to preserve the meaning and spirit of the original work.
+> The American version serves as a comparative reference and technical foundation.
+> Our priority is to preserve the meaning and spirit of the original work.
 
 ---
 
@@ -297,7 +306,8 @@ An edition aiming for maximum fluidity, subject to technical feasibility, compat
 Particular attention will be paid to movement speed, enemies, animations, combat and in-game events.
 
 > [!NOTE]
-> The Enhanced editions will be developed separately. The stability of the Standard edition remains our priority.
+> The Enhanced editions will be developed separately.
+> The stability of the Standard edition remains our priority.
 
 ---
 
@@ -367,6 +377,12 @@ Our priority is not to translate the game as quickly as possible, but to deliver
 | **1.0 Standard** | Final release | ⚪ Planned |
 | **Enhanced 30 FPS** | Enhanced edition | 🔵 Under consideration |
 | **Enhanced 60 FPS** | Enhanced edition | 🟣 Under consideration |
+| **1.x** | Maintenance, fixes and further improvements | ♻️ Post-release |
+
+> [!NOTE]
+> **The release of version 1.0 will not necessarily mark the end of the project.**
+>
+> Community feedback, new technical discoveries and player suggestions may lead to future updates.
 
 ---
 
