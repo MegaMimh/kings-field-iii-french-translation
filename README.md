@@ -24,7 +24,7 @@ Notre ambition est de proposer une traduction française complète, fidèle aux 
 
 ---
 
-## 👤 À propos de l'auteur — Renka
+## 👤 À propos de l'auteur — ®€nκλ
 
 Passionné de jeux vidéo rétro et de traduction, King's Field III n'est pas mon premier projet de localisation française.
 
@@ -339,7 +339,7 @@ Our ambition is to deliver a complete French translation faithful to the origina
 
 ---
 
-## 👤 About the author — Renka
+## 👤 About the author — ®€nκλ
 
 As a passionate retro gaming and fan translation enthusiast, King's Field III is not my first French localization project.
 
@@ -638,4 +638,4 @@ All original game rights belong to their respective owners.
 
 ### ⚔️ Réalisé avec passion pour King's Field et sa communauté.
 
-**Renka**
+**®€nκλ**
