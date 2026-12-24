@@ -324,7 +324,9 @@ Merci à toutes celles et ceux qui choisiront de m'accompagner dans cette aventu
 
 ### ☕ Apporter votre soutien
 
-Si vous souhaitez contribuer volontairement aux frais du projet, vous pouvez utiliser le bouton **Sponsor** de ce dépôt ou mon lien PayPal.
+Si vous souhaitez contribuer volontairement aux frais du projet, vous pouvez utiliser le bouton **Sponsor** de ce dépôt (il propose Ko-fi et PayPal) ou directement l'un de ces liens :
+
+**[☕ Soutenir le projet via Ko-fi](https://ko-fi.com/miimee81101)**
 
 **[❤️ Soutenir le projet via PayPal](https://paypal.me/Megamimh62)**
 
@@ -675,7 +677,9 @@ Thank you to everyone who chooses to join me on this journey.
 
 ### ☕ Make a contribution
 
-If you wish to voluntarily contribute towards development expenses, you can use the **Sponsor** button on this repository or my PayPal link.
+If you wish to voluntarily contribute towards development expenses, you can use the **Sponsor** button on this repository (it offers both Ko-fi and PayPal) or one of these links directly:
+
+**[☕ Support the project on Ko-fi](https://ko-fi.com/miimee81101)**
 
 **[❤️ Support the project via PayPal](https://paypal.me/Megamimh62)**
 
