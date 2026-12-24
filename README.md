@@ -4,7 +4,12 @@
 
 🇫🇷 **[Français](#français)** | 🇬🇧 **[English](#english)**
 
-🟢 Projet actif · 🟡 Community Preview en préparation
+🟢 Projet actif · 🟢 0.5 Alpha — Community Preview disponible
+
+> [!TIP]
+> **🇫🇷 La 0.5 Alpha — Community Preview est disponible !** · **[Télécharger](https://github.com/MegaMimh/kings-field-iii-french-translation/releases/tag/v0.5-alpha)** · [Détails](#-community-preview--05-alpha)
+>
+> **🇬🇧 The 0.5 Alpha — Community Preview is available!** · **[Download](https://github.com/MegaMimh/kings-field-iii-french-translation/releases/tag/v0.5-alpha)** · [Details](#-community-preview--05-alpha-1)
 
 ---
 
@@ -100,7 +105,7 @@ Une attention particulière sera portée à la vitesse des déplacements, des en
 
 ## 🎬 Vidéos et restauration japonaise
 
-Nous étudions également la possibilité de proposer deux options concernant les séquences vidéo.
+Deux options sont proposées pour les séquences vidéo, dès la Community Preview.
 
 | Option | Version requise | Objectif |
 | :--- | :--- | :--- |
@@ -109,23 +114,21 @@ Nous étudions également la possibilité de proposer deux options concernant le
 
 L'option Restoration vise à proposer une expérience plus proche de l'œuvre japonaise originale.
 
-Elle nécessiterait que le joueur dispose de ses propres exemplaires des deux versions du jeu, sans distribution directe des ressources originales japonaises par notre projet.
-
-Ces possibilités restent soumises aux vérifications techniques et aux autorisations nécessaires.
+Elle nécessite que le joueur dispose de ses propres exemplaires des deux versions du jeu : les vidéos japonaises sont reconstruites sur son ordinateur, à partir de ses disques, sans distribution des ressources originales par notre projet.
 
 ---
 
-## 🤝 Collaboration technique
+## 🔧 Éditions Enhanced : travaux de référence
 
-Pour les éditions Enhanced, nous souhaitons nous appuyer sur les travaux de **JonathanDC64** :
+Les éditions Enhanced 30 FPS et 60 FPS sont à l'étude. Aucune n'est disponible à ce jour.
+
+Le patch public de **JonathanDC64** constitue la référence existante pour ces modes :
 
 [King's Field II — 30/60 FPS Patch](https://github.com/JonathanDC64/kf2-60fps)
 
-Nous avons pris contact avec son auteur afin de lui proposer une collaboration respectueuse de son travail, avec une attribution complète de ses contributions.
+JonathanDC64 n'est pas associé à notre projet, et aucun de ses travaux n'est inclus dans nos versions. Toute utilisation future de son travail se ferait uniquement avec son accord et une attribution complète.
 
-Notre ambition est également de partager nos éventuelles corrections, améliorations et découvertes techniques avec lui et avec la communauté.
-
-*Cette collaboration reste à confirmer.*
+Nous souhaitons partager nos éventuelles corrections et découvertes techniques avec la communauté.
 
 ---
 
@@ -174,7 +177,7 @@ Notre priorité n'est pas de traduire le jeu le plus rapidement possible, mais d
 
 | Version | Objectif | État |
 | :--- | :--- | :--- |
-| **0.5 Alpha Community Preview** | Première découverte communautaire | 🟡 En préparation |
+| **0.5 Alpha Community Preview** | Première découverte communautaire | 🟢 [Disponible](https://github.com/MegaMimh/kings-field-iii-french-translation/releases/tag/v0.5-alpha) (pre-release) |
 | **0.6 Alpha r3** | Jalon technique de référence | 🟢 Atteint |
 | **0.7 Alpha r1** | Version cumulative de développement | 🟡 En cours de validation |
 | **0.8 Bêta** | Finalisation de la traduction | ⚪ Planifiée |
@@ -182,7 +185,7 @@ Notre priorité n'est pas de traduire le jeu le plus rapidement possible, mais d
 | **1.0 Standard** | Publication de l'édition finale | ⚪ Planifiée |
 | **Enhanced 30 FPS** | Édition améliorée | 🔵 À l'étude |
 | **Enhanced 60 FPS** | Édition améliorée | 🟣 À l'étude |
-| **Restoration** | Restauration des vidéos japonaises | 🔵 À l'étude |
+| **Restoration** | Restauration des vidéos japonaises | 🟢 Proposée dès la 0.5 (introduction, scène de Leon) |
 | **1.x** | Suivi, corrections et nouvelles améliorations | ♻️ Après publication |
 
 > [!NOTE]
@@ -192,29 +195,67 @@ Notre priorité n'est pas de traduire le jeu le plus rapidement possible, mais d
 
 ---
 
-## 🌟 Community Preview
+## 🌟 Community Preview — 0.5 Alpha
 
-Une première version de découverte est actuellement en préparation.
+La première version de découverte est disponible depuis le 24 décembre 2026.
 
-Cette édition préliminaire a pour objectif de permettre à la communauté de découvrir une partie du travail déjà accompli et de participer à son amélioration.
+**➡️ [Télécharger la 0.5 Alpha — Community Preview](https://github.com/MegaMimh/kings-field-iii-french-translation/releases/tag/v0.5-alpha)**
 
-Elle devrait notamment présenter :
-
-- Les menus et l'interface en français.
-- Les noms des objets et des sorts.
-- Une partie des dialogues traduits.
-- Un aperçu de la qualité de notre localisation.
-
-Le contenu définitif de cette édition sera précisé dans ses notes de publication.
+Elle a pour objectif de permettre à la communauté de découvrir une partie du travail déjà accompli et de participer à son amélioration.
 
 > [!WARNING]
-> **La Community Preview ne sera pas une traduction complète.**
+> **La Community Preview n'est pas une traduction complète.**
 >
-> Certains textes, descriptions, inscriptions et dialogues resteront en anglais.
+> De nombreux textes, descriptions, inscriptions et dialogues restent en anglais.
 >
 > Notre version interne de développement est plus avancée que cette première édition de découverte.
 
-Nous souhaitons proposer cette présentation dès que sa préparation et les vérifications nécessaires auront été achevées.
+### Un seul exécutable, deux éditions
+
+Le téléchargement est **un unique programme Windows** (`KF3FR-0.5-Alpha-Community-Preview.exe`) : rien à décompresser. L'installateur graphique, en français et en anglais, propose deux éditions au choix :
+
+| | **Standard Edition** | **Restoration Edition** |
+| :--- | :--- | :--- |
+| Image(s) demandée(s) | *King's Field II* (USA) | *King's Field II* (USA) **et** *King's Field III* (Japan) (Rev 1) |
+| Vidéos | image et voix anglaises | images et voix japonaises restaurées |
+| Sous-titres français (introduction, scène de Leon) | oui | oui |
+| Écran titre | américain d'origine, menu français | japonais retouché, menu français |
+| Durée indicative d'installation* | environ 1 à 3 minutes | environ 13 à 20 minutes |
+
+Les textes français du jeu sont identiques dans les deux éditions.
+
+\* *Mesurée sur notre machine (processeur à 16 cœurs) ; davantage sur un ordinateur moins puissant ou en mode économie d'énergie.*
+
+### Ce qui est traduit
+
+- Interface et menus, écran de chargement.
+- 120 noms d'objets.
+- Noms de sorts et 25 fiches de sorts.
+- Une partie des dialogues et le journal des conversations correspondant.
+- Sous-titres de l'introduction et de la scène de Leon.
+
+### Ce qui reste en anglais
+
+- Descriptions d'objets, bestiaire, fiches et expertises.
+- Enseignes et messages d'événements.
+- Dialogues du géant, de Light et de Vallad, entre autres.
+- Vidéo de fin : anglaise en Standard, japonaise d'origine en Restoration.
+
+La liste complète et les limitations connues sont accessibles dans le programme (bouton *Documentation / Licences*).
+
+### Installation
+
+> [!IMPORTANT]
+> **Aucune image du jeu n'est fournie.** Vous devez posséder vos propres disques. Le programme reconstruit le jeu traduit sur votre ordinateur, à partir de vos propres images BIN/CUE, qui ne sont jamais modifiées.
+
+1. Téléchargez `KF3FR-0.5-Alpha-Community-Preview.exe` depuis la [page de la Release](https://github.com/MegaMimh/kings-field-iii-french-translation/releases/tag/v0.5-alpha) et vérifiez son empreinte SHA-256 (fichier `SHA256SUMS.txt`).
+2. Lancez-le directement : choisissez l'édition, vos images et un dossier de destination, puis cliquez sur « Créer l'image traduite ».
+3. Patientez jusqu'à la fin de la vérification.
+4. Ouvrez le fichier `.cue` créé dans votre émulateur.
+
+Programme Windows uniquement dans cette version. Au premier lancement, Windows SmartScreen peut afficher un avertissement (éditeur inconnu) : choisissez *Informations complémentaires → Exécuter quand même*. Émulateur essayé : DuckStation ; au menu titre, validez avec START.
+
+Vos retours sont bienvenus dans l'onglet *Issues* : merci d'indiquer l'édition, l'émulateur et l'endroit du jeu concerné. Ne partagez jamais d'image du jeu ni de lien vers une image.
 
 ---
 
@@ -288,7 +329,9 @@ Si vous souhaitez contribuer volontairement aux frais du projet, vous pouvez uti
 **[❤️ Soutenir le projet via PayPal](https://paypal.me/Megamimh62)**
 
 > [!NOTE]
-> **Le soutien financier restera entièrement facultatif.**
+> **Le soutien financier est entièrement facultatif.**
+>
+> Il ne donne lieu à aucune contrepartie et n'ouvre aucun accès privilégié au patch : la Community Preview et les futures versions restent gratuites et identiques pour tous.
 >
 > Notre intention est de permettre à tous les joueurs d'accéder gratuitement aux éditions dont la diffusion aura été autorisée, sans contenu exclusif réservé aux personnes apportant un soutien financier.
 
@@ -415,7 +458,7 @@ Particular attention will be paid to movement speed, enemies, animations, combat
 
 ## 🎬 Videos and Japanese restoration
 
-We are also exploring the possibility of offering two options for video sequences.
+Two options are offered for video sequences, starting with the Community Preview.
 
 | Option | Required versions | Goal |
 | :--- | :--- | :--- |
@@ -424,23 +467,21 @@ We are also exploring the possibility of offering two options for video sequence
 
 The Restoration option aims to provide an experience closer to the original Japanese work.
 
-Players would need their own copies of both game versions, without original Japanese game assets being directly distributed by our project.
-
-These options remain subject to technical verification and the necessary permissions.
+Players need their own copies of both game versions: the Japanese videos are rebuilt on their computer from their own discs, and no original game assets are distributed by our project.
 
 ---
 
-## 🤝 Technical collaboration
+## 🔧 Enhanced editions: prior work
 
-For the Enhanced editions, we hope to build upon the work of **JonathanDC64**:
+The Enhanced 30 FPS and 60 FPS editions are under consideration. Neither is available at this time.
+
+The public patch by **JonathanDC64** is the existing reference for these modes:
 
 [King's Field II — 30/60 FPS Patch](https://github.com/JonathanDC64/kf2-60fps)
 
-We have contacted the original author to propose a respectful collaboration, with full credit for his contributions.
+JonathanDC64 is not associated with our project, and none of his work is included in our releases. Any future use of his work would only happen with his consent and full credit.
 
-We also hope to share any fixes, improvements and technical discoveries with him and the community.
-
-*This collaboration has yet to be confirmed.*
+We hope to share any fixes and technical discoveries with the community.
 
 ---
 
@@ -489,7 +530,7 @@ Our priority is not to translate the game as quickly as possible, but to deliver
 
 | Version | Goal | Status |
 | :--- | :--- | :--- |
-| **0.5 Alpha Community Preview** | First community preview | 🟡 In preparation |
+| **0.5 Alpha Community Preview** | First community preview | 🟢 [Available](https://github.com/MegaMimh/kings-field-iii-french-translation/releases/tag/v0.5-alpha) (pre-release) |
 | **0.6 Alpha r3** | Technical reference milestone | 🟢 Completed |
 | **0.7 Alpha r1** | Cumulative development build | 🟡 Undergoing validation |
 | **0.8 Beta** | Translation finalization | ⚪ Planned |
@@ -497,7 +538,7 @@ Our priority is not to translate the game as quickly as possible, but to deliver
 | **1.0 Standard** | Final release | ⚪ Planned |
 | **Enhanced 30 FPS** | Enhanced edition | 🔵 Under consideration |
 | **Enhanced 60 FPS** | Enhanced edition | 🟣 Under consideration |
-| **Restoration** | Japanese video restoration | 🔵 Under consideration |
+| **Restoration** | Japanese video restoration | 🟢 Offered from 0.5 (intro, Leon's scene) |
 | **1.x** | Maintenance, fixes and further improvements | ♻️ Post-release |
 
 > [!NOTE]
@@ -507,29 +548,67 @@ Our priority is not to translate the game as quickly as possible, but to deliver
 
 ---
 
-## 🌟 Community Preview
+## 🌟 Community Preview — 0.5 Alpha
 
-An initial preview edition is currently in preparation.
+The first preview edition has been available since December 24, 2026.
 
-This preliminary edition aims to give the community an opportunity to discover part of the work already completed and contribute to its improvement.
+**➡️ [Download the 0.5 Alpha — Community Preview](https://github.com/MegaMimh/kings-field-iii-french-translation/releases/tag/v0.5-alpha)**
 
-It is expected to feature:
-
-- French menus and user interface.
-- French item and spell names.
-- Partially translated dialogue.
-- An early look at the quality of our localization.
-
-The final contents of this edition will be detailed in its release notes.
+It aims to give the community an opportunity to discover part of the work already completed and contribute to its improvement.
 
 > [!WARNING]
-> **The Community Preview will not be a complete translation.**
+> **The Community Preview is not a complete translation.**
 >
-> Some text, descriptions, signs and dialogue will remain in English.
+> Much of the text, descriptions, signs and dialogue remains in English.
 >
 > Our internal development build is more advanced than this initial preview edition.
 
-We hope to make this preview available once its preparation and the necessary checks have been completed.
+### One executable, two editions
+
+The download is **a single Windows program** (`KF3FR-0.5-Alpha-Community-Preview.exe`): nothing to extract. The graphical installer, in French and English, offers two editions:
+
+| | **Standard Edition** | **Restoration Edition** |
+| :--- | :--- | :--- |
+| Required image(s) | *King's Field II* (USA) | *King's Field II* (USA) **and** *King's Field III* (Japan) (Rev 1) |
+| Movies | English video and voices | restored Japanese video and voices |
+| French subtitles (intro, Leon's scene) | yes | yes |
+| Title screen | original US, French menu | retouched Japanese, French menu |
+| Approximate installation time* | about 1 to 3 minutes | about 13 to 20 minutes |
+
+The French in-game text is the same in both editions.
+
+\* *Measured on our machine (16-core processor); longer on a less powerful computer or in power saver mode.*
+
+### What is translated
+
+- Interface and menus, loading screen.
+- 120 item names.
+- Spell names and 25 spell sheets.
+- Part of the dialogue and the matching conversation log.
+- Subtitles for the intro and for Leon's scene.
+
+### What remains in English
+
+- Item descriptions, bestiary, info sheets and appraisals.
+- Signs and event messages.
+- Dialogue of the giant, Light and Vallad, among others.
+- Ending movie: English in Standard, original Japanese in Restoration.
+
+The full list and the known limitations are available inside the program (*Documentation / Licenses* button).
+
+### Installation
+
+> [!IMPORTANT]
+> **No game image is provided.** You must own your discs. The program rebuilds the translated game on your computer from your own BIN/CUE images, which are never modified.
+
+1. Download `KF3FR-0.5-Alpha-Community-Preview.exe` from the [release page](https://github.com/MegaMimh/kings-field-iii-french-translation/releases/tag/v0.5-alpha) and check its SHA-256 hash (`SHA256SUMS.txt` file).
+2. Run it directly: choose the edition, your images and a destination folder, then click “Create the translated image”.
+3. Wait until the final check is complete.
+4. Open the generated `.cue` file in your emulator.
+
+Windows-only in this release. On first launch, Windows SmartScreen may warn (unknown publisher): choose *More info → Run anyway*. Emulator tried: DuckStation; on the title menu, confirm with START.
+
+Feedback is welcome in the *Issues* tab: please state the edition, the emulator and where in the game it happens. Never share game images or links to them.
 
 ---
 
@@ -601,7 +680,9 @@ If you wish to voluntarily contribute towards development expenses, you can use 
 **[❤️ Support the project via PayPal](https://paypal.me/Megamimh62)**
 
 > [!NOTE]
-> **Financial support will remain entirely optional.**
+> **Financial support is entirely optional.**
+>
+> It comes with no reward and grants no privileged access to the patch: the Community Preview and future releases remain free and identical for everyone.
 >
 > Our intention is to make authorized releases freely available to everyone, without content restricted exclusively to financial supporters.
 
